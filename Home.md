@@ -12,6 +12,7 @@
 
 ## Misc
 
+* [Example of Github repo with code](https://github.com/amontoison/qr_mumps.jl), with documentation, CI, citation, doi, etc.
 * You can use VSCode to code: see https://www.julia-vscode.org/docs/dev/gettingstarted/
 * [Optimisation of the code](https://docs.julialang.org/en/v1/manual/performance-tips/)
 * [Julia and VsCode](https://www.julia-vscode.org/docs/stable/userguide/formatter/)
