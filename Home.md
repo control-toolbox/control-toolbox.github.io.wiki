@@ -10,6 +10,10 @@
 * [Tips and tricks](https://www.juliabloggers.com/tips-and-tricks-to-register-your-first-julia-package/)
 * [TagBot](https://github.com/marketplace/actions/julia-tagbot)
 
+## Optimization solvers
+
+* [JuliaSmoothOptimizer](https://juliasmoothoptimizers.github.io)
+
 ## Misc
 
 * [Example of Github repo with code](https://github.com/amontoison/qr_mumps.jl), with documentation, CI, citation, doi, etc.
