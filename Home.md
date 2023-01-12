@@ -10,8 +10,9 @@
 * [Tips and tricks](https://www.juliabloggers.com/tips-and-tricks-to-register-your-first-julia-package/)
 * [TagBot](https://github.com/marketplace/actions/julia-tagbot)
 
-## Optimization solvers
+## Equation / Optimization solvers
 
+* [SciML](https://github.com/SciML)
 * [JuliaSmoothOptimizer](https://juliasmoothoptimizers.github.io)
 
 ## Misc
