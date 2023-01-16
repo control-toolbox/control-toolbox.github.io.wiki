@@ -5,6 +5,7 @@
 * [Julia package setup tutorial](https://bjack205.github.io/tutorial/2021/07/16/julia_package_setup.html)
 * [Creating package](https://pkgdocs.julialang.org/dev/creating-packages/)
 * [Local registry for local dev and unregistered dependencies](https://github.com/GunnarFarneback/LocalRegistry.jl)
+* [CI with private registry](https://github.com/julia-actions/add-julia-registry)
 
 ## Register your Julia package
 
