@@ -8,6 +8,7 @@
 * [CI with private registry](https://github.com/julia-actions/add-julia-registry)
 * [Semantic versioning](https://semver.org)
 * [SciML Benchmark project](https://docs.sciml.ai/SciMLBenchmarksOutput/stable/)
+* [Example with CI, downloads number...](https://github.com/JuliaSmoothOptimizers/Krylov.jl)
 
 ## Register your Julia package
 
