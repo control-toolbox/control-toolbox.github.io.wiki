@@ -7,6 +7,7 @@
 * [Local registry for local dev and unregistered dependencies](https://github.com/GunnarFarneback/LocalRegistry.jl)
 * [CI with private registry](https://github.com/julia-actions/add-julia-registry)
 * [Semantic versioning](https://semver.org)
+* [SciML Benchmark project](https://docs.sciml.ai/SciMLBenchmarksOutput/stable/)
 
 ## Register your Julia package
 
