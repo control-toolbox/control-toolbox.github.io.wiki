@@ -31,3 +31,4 @@
 * [ColPrac: Contributor's Guide on Collaborative Practices for Community Packages](https://github.com/SciML/ColPrac)
 * [SciML Style Guide for Julia](https://docs.sciml.ai/SciMLStyle/stable/#SciML-Style-Guide-for-Julia)
 * [Recipe for plot](https://github.com/JuliaPlots/RecipesBase.jl) : au lieu de redéfinir plot.
+* Example of an application as a package: [NBodySimulator](https://github.com/SciML/NBodySimulator.jl)
