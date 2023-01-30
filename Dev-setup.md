@@ -7,6 +7,6 @@ pkg> registry add https://github.com/control-toolbox/ct-registry.git
 ```
 - add resource for dev
 ```shell
-pkg> dev /home/caillau/OptimalControl.jl
+pkg> dev /home/user/OptimalControl.jl
    Resolving package versions...
 ```
