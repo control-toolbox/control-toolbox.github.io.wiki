@@ -1,3 +1,15 @@
+Work into a project:
+- add, if necessary, officially unregistered packages according to
+```shell
+pkg> registry add https://github.com/control-toolbox/ct-registry.git
+     Cloning registry from "https://github.com/control-toolbox/ct-registry.git"
+       Added registry `ct-registry` to `~/.julia/registries/ct-registry`
+```
+- activate the project from its root dir (containing `Project.toml`)
+```julia
+pkg> activate .
+```
+
 Set up julia environment for dev:
 - add local registry in the package REPL
 ```shell
