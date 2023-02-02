@@ -9,6 +9,7 @@ pkg> registry add https://github.com/control-toolbox/ct-registry.git
 ```julia
 pkg> activate .
 ```
+- NB : pour utiliser un module interne au projet, faire `using .[module name]`.
 
 Set up julia environment for dev:
 - add local registry in the package REPL
