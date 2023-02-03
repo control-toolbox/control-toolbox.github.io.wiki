@@ -38,5 +38,5 @@ using MyPackage
 ## Misc
 - to use a module that is inside the current project
 ```julia
-using .MyPackage
+using .MyModule
 ```
