@@ -18,6 +18,7 @@ We assume that we use a personal registry such as [ct-registry](https://github.c
 to manage the current package. This personal registry being managed by the package [LocalRegistry](https://github.com/GunnarFarneback/LocalRegistry.jl). The first time you want to register your package, follow
 the following [guidelines](https://github.com/GunnarFarneback/LocalRegistry.jl#register-a-package).
 
+To register a new version of your package, do
 ```julia
 using LocalRegistry
 register(package)
