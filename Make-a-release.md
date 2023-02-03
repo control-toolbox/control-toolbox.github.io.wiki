@@ -18,7 +18,7 @@ We assume that we use a personal registry such as [ct-registry](https://github.c
 to manage the current package. This personal registry being managed by the package [LocalRegistry](https://github.com/GunnarFarneback/LocalRegistry.jl). The first time you want to register your package, follow
 the following [guidelines](https://github.com/GunnarFarneback/LocalRegistry.jl#register-a-package).
 
-### First possibility: use `LocalRegistry`
+### A) First possibility: use `LocalRegistry`
 
 To register a new version of your package, do
 ```julia
@@ -32,7 +32,7 @@ of the package's `Project.toml` file.
 
 To add a tag and make a release...
 
-### Second possibility: use `PkgDev` and `TagBot`
+### B) Second possibility: use `PkgDev` and `TagBot`
 
 The simplest way to tag a new release is to use [TagBot](https://github.com/marketplace/actions/julia-tagbot). You need to create a [TagBot.yml](https://github.com/control-toolbox/HamiltonianFlows.jl/blob/main/.github/workflows/TagBot.yml) file for the configuration.
 
