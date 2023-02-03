@@ -28,7 +28,7 @@ When adding a new version of a package, the registry can be
 omitted. The new version number is obtained from the `version` field
 of the package's `Project.toml` file.
 
-## Simplified Registration of Active Package or Current Directory
+## Simplified registration of active package or current directory
 
 If you start Julia with the `--project` flag or use `Pkg.activate` to
 activate a developed package, this package can be registered simply by
@@ -44,7 +44,9 @@ you have exactly one installed registry beside the `General` registry.
 If you run `register()` but the active project is not a package, it
 will look for a package in the current directory.
 
-##
+## Make a Github tag
+
+ 
 
 
 
