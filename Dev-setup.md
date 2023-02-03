@@ -24,3 +24,7 @@ pkg> dev /home/user/OptimalControl.jl
    Resolving package versions...
 ```
 - notebook run: package is known thanks to `dev` (`dev` replaces an `add` command for an under dev package)
+- running test in a shell:
+```shell
+julia --project=. -e 'using Pkg; Pkg.test()' |& tee -a tmp/log
+```
