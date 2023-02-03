@@ -41,7 +41,7 @@ To make a release, then you can do it via Github web page.
 
 ### B) Second possibility: use `PkgDev` and `TagBot`
 
-The simplest way to tag a new release is to use [TagBot](https://github.com/marketplace/actions/julia-tagbot). You need to create a [TagBot.yml](https://github.com/control-toolbox/HamiltonianFlows.jl/blob/main/.github/workflows/TagBot.yml) file for the configuration.
+The simplest way to tag a new release is to use [PkgDev.jl](https://github.com/JuliaLang/PkgDev.jl) with [TagBot](https://github.com/marketplace/actions/julia-tagbot). You need to create a [TagBot.yml](https://github.com/control-toolbox/HamiltonianFlows.jl/blob/main/.github/workflows/TagBot.yml) file for the configuration.
 
 ```julia
 PkgDev.tag(package_name, version=nothing; registry=nothing, release_notes=nothing)
