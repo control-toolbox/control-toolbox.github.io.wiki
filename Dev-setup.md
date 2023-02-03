@@ -1,30 +1,42 @@
-Work into a project:
-- add, if necessary, officially unregistered packages according to
+## Packages (1/2): official / local registry
+- add, if necessary, local (= non officially registered packages) according to
 ```shell
 pkg> registry add https://github.com/control-toolbox/ct-registry.git
      Cloning registry from "https://github.com/control-toolbox/ct-registry.git"
        Added registry `ct-registry` to `~/.julia/registries/ct-registry`
 ```
-- activate the project from its root dir (containing `Project.toml`)
-```julia
-pkg> activate .
-```
-- NB : pour utiliser un module interne au projet, faire `using .[module name]`.
 
-Set up julia environment for dev:
-- add local registry in the package REPL
+## Packages (2/2): add / dev
+- either use a stable version of a package (pinned version using `Project.toml`)
 ```shell
-pkg> registry add https://github.com/control-toolbox/ct-registry.git
-     Cloning registry from "https://github.com/control-toolbox/ct-registry.git"
-       Added registry `ct-registry` to `~/.julia/registries/ct-registry`
+pkg> add MyPackage
 ```
-- add resource for dev
+- or use an under development one (referenced either from a local path, or from a git repo):
 ```shell
 pkg> dev /home/user/OptimalControl.jl
    Resolving package versions...
 ```
-- notebook run: package is known thanks to `dev` (`dev` replaces an `add` command for an under dev package)
-- running test in a shell:
+
+## Person: developer / user
+- as a developer, activate the project from its root dir (containing `Project.toml`)
+```shell
+pkg> activate .
+```
+- and run the test like this
+```shell
+pkg> test
+```
+- or from the shell
 ```shell
 julia --project=. -e 'using Pkg; Pkg.test()' |& tee -a tmp/log
+```
+- as a user, I just want to use the developed package, for instance inside a notebook:
+```julia
+using MyPackage
+```
+
+## Misc
+- to use a module that is inside the current project
+```julia
+using .[module name]
 ```
