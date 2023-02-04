@@ -30,14 +30,7 @@ When adding a new version of a package, the registry can be
 omitted. The new version number is obtained from the `version` field
 of the package's `Project.toml` file.
 
-To add a tag:
-```bash
-git tag -a v0.1.0 -m "<description of version>" git-tree-sha
-git push origin v0.1.0
-```
-where `git-tree-sha` may be found in the `Versions.toml` of the package directory in [ct-registry](https://github.com/control-toolbox/ct-registry).
-
-To make a release, then you can do it via Github web page.
+Then, to make the release, you can do it via Github web page. Add a tag of the form `vx.y.z`.
 
 ### (NOT WORKING) B) Second possibility: use `PkgDev` and `TagBot`
 
