@@ -20,17 +20,20 @@ the following [guidelines](https://github.com/GunnarFarneback/LocalRegistry.jl#r
 
 ### A) First possibility: use `LocalRegistry`
 
-To register a new version of your package, do
+**Step 1.** To register a new version of your package, go to the `main` branch (the `Project.toml` must be updated) and do
 ```julia
+pkg> activate .
 using LocalRegistry
-register(package)
+using MyPackage
+register()
 ```
 
-When adding a new version of a package, the registry can be
-omitted. The new version number is obtained from the `version` field
-of the package's `Project.toml` file.
+**Remarks**. 
 
-Then, to make the release, you can do it via Github web page. Add a tag of the form `vx.y.z`.
+* When adding a new version of a package, the registry can be omitted. 
+* The new version number is obtained from the `version` field of the package's `Project.toml` file.
+
+**Step 2.** Then, to make the release visible on the `Github` repo, make a new "release" with a tag of the form `vx.y.z`.
 
 ### (NOT WORKING) B) Second possibility: use `PkgDev` and `TagBot`
 
