@@ -28,7 +28,7 @@ pkg> test
 ```
 - or from the shell
 ```shell
-julia --project=. -e 'using Pkg; Pkg.test()' |& tee -a tmp/log
+julia --project=. -e 'using Pkg; Pkg.test()' |& tee -a /tmp/log
 ```
 - as a user, I just want to use the developed package, for instance inside a notebook:
 ```julia
