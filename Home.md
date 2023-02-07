@@ -1,18 +1,1 @@
 # Welcome to the control-toolbox.github.io wiki!
-
-## Misc
-
-* [Example of Github repo with code](https://github.com/amontoison/qr_mumps.jl), with documentation, CI, citation, doi, etc.
-* You can use VSCode to code: see https://www.julia-vscode.org/docs/dev/gettingstarted/
-* [Optimisation of the code](https://docs.julialang.org/en/v1/manual/performance-tips/)
-* [Julia and VsCode](https://www.julia-vscode.org/docs/stable/userguide/formatter/)
-* [Documentation](https://juliadocs.github.io/Documenter.jl/stable/)
-* Exemple de code + doc + galerie : [SciMLTutorials.jl](https://github.com/SciML/SciMLTutorials.jl)
-* [Exemple de benchmark simple](https://diffeq.sciml.ai/stable/tutorials/faster_ode_example/#Example-Accelerating-a-Non-Stiff-Equation:-The-Lorenz-Equation)
-* [ColPrac: Contributor's Guide on Collaborative Practices for Community Packages](https://github.com/SciML/ColPrac)
-* [SciML Style Guide for Julia](https://docs.sciml.ai/SciMLStyle/stable/#SciML-Style-Guide-for-Julia)
-* [Recipe for plot](https://github.com/JuliaPlots/RecipesBase.jl) : au lieu de redéfinir plot.
-* Example of an application as a package: [NBodySimulator](https://github.com/SciML/NBodySimulator.jl)
-* [Developer setup](https://github.com/control-toolbox/control-toolbox.github.io/wiki/Dev-setup)
-* [Julia for High Performance Scientific Computing](https://github.com/ENCCS/Julia-for-HPC)
-* [Macros tutorial](https://github.com/johnmyleswhite/julia_tutorials/blob/master/From%20Macros%20to%20DSLs%20in%20Julia%20-%20Part%201%20-%20Macros.ipynb)
