@@ -1,11 +1,5 @@
 # Welcome to the control-toolbox.github.io wiki!
 
-## Equation / Optimization solvers
-
-* See the documentations: [optimization](https://docs.sciml.ai/Overview/stable/getting_started/first_optimization/#first_opt) and [equations](https://docs.sciml.ai/Overview/stable/getting_started/find_root/#find_root)
-* [SciML](https://github.com/SciML)
-* [JuliaSmoothOptimizer](https://juliasmoothoptimizers.github.io)
-
 ## Misc
 
 * [Example of Github repo with code](https://github.com/amontoison/qr_mumps.jl), with documentation, CI, citation, doi, etc.
