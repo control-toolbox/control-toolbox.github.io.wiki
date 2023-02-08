@@ -11,4 +11,4 @@
 * Example of an application as a package: [NBodySimulator](https://github.com/SciML/NBodySimulator.jl)
 * [Developer setup](https://github.com/control-toolbox/control-toolbox.github.io/wiki/Dev-setup)
 * [Julia for High Performance Scientific Computing](https://github.com/ENCCS/Julia-for-HPC)
-* [Macros tutorial](https://github.com/johnmyleswhite/julia_tutorials/blob/master/From%20Macros%20to%20DSLs%20in%20Julia%20-%20Part%201%20-%20Macros.ipynb)
+* [Macros tutorial](https://github.com/johnmyleswhite/julia_tutorials/blob/master/From%20Macros%20to%20DSLs%20in%20Julia%20-%20Part%201%20-%20Macros.ipynb), [DSL Tuto](https://github.com/johnmyleswhite/julia_tutorials/blob/master/From%20Macros%20to%20DSLs%20in%20Julia%20-%20Part%202%20-%20DSLs.ipynb)
