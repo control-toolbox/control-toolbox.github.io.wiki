@@ -22,6 +22,10 @@ pkg> dev /home/user/OptimalControl.jl
 ```shell
 pkg> activate .
 ```
+- possibly followed by an
+```shell
+pkg> update
+```
 - and run the test like this
 ```shell
 pkg> test
