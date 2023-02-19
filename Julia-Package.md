@@ -7,6 +7,7 @@
 * [Semantic versioning](https://semver.org)
 * [SciML Benchmark project](https://docs.sciml.ai/SciMLBenchmarksOutput/stable/)
 * [Example with CI, downloads number...](https://github.com/JuliaSmoothOptimizers/Krylov.jl)
+* [compat](https://pkgdocs.julialang.org/dev/repl/#repl-compat)
 
 ## Register your Julia package
 
