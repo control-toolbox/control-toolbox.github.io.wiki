@@ -22,9 +22,9 @@ pkg> dev /home/user/OptimalControl.jl
 ```shell
 pkg> activate .
 ```
-- possibly followed by an
+- followed by an (to create the `Manifest.toml`)
 ```shell
-pkg> update
+pkg> instantiate
 ```
 - and run the test like this
 ```shell
