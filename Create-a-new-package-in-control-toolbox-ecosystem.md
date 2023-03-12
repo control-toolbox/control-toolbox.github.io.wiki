@@ -1,5 +1,3 @@
-# Creta a new Julia package
-
 ## Objective
 The objective of this post (inspired by this [tutorial](http://bjack205.github.io/tutorial/2021/07/16/julia_package_setup.html)) is to provide a detailed and easy-to-follow guide for setting up a new package in Julia for the `control-toolbox`, complete with continuous integration, code coverage, and documentation.
 
