@@ -90,7 +90,7 @@ Again using GitHub, add a new file named `LICENSE` and use the license template 
 Back in your Julia REPL, still in the package manager, add your new package to your `~/.julia/dev` 
 folder using the `dev` command in the package manager:
 
-![Alt text](dev_package.png)
+/Users/ocots/Boulot/recherche/Logiciels/dev/control-toolbox/save/dev_package.png
 
 This will clone your repo into `~/.julia/dev/NewPackage`, which is on the Julia package search path, so that you can type `using NewPackage` anywhere on your system and it will load your package. You can now delete the original folder we created in our temporary location.
 
