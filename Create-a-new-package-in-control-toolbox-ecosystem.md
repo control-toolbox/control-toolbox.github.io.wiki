@@ -105,7 +105,7 @@ While I usually find it helpful to keep all my packages in the `dev` folder, alt
 To add Julia dependencies to your project, launch the `Julia REPL`, and activate the package 
 environment using `activate .` in the package manager:
 
-![Alt text](activate_project.png)
+![activate_project](https://user-images.githubusercontent.com/66357348/224539847-db3d1581-d26d-47ad-8d48-7e062345cc96.png)
 
 Once you’ve activated the project environment, add packages using the package manager as you would normally. These packages will automatically get added to your `Project.toml` and `Manifest.toml` files.
 
