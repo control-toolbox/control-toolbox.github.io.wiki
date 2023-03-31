@@ -6,7 +6,7 @@ pkg> registry add https://github.com/control-toolbox/ct-registry.git
        Added registry `ct-registry` to `~/.julia/registries/ct-registry`
 ```
 
-## Packages (2/2): add / dev
+## [Packages (2/2): add / dev](https://pkgdocs.julialang.org/v1/managing-packages/#developing)
 - either use a stable version of a package (pinned version using `Project.toml`)
 ```shell
 pkg> add MyPackage
@@ -15,6 +15,10 @@ pkg> add MyPackage
 ```shell
 pkg> dev /home/user/OptimalControl.jl
    Resolving package versions...
+```
+- to go back to a registered version, do
+```julia
+pkg> free OptimalControl.jl
 ```
 
 ## Person: developer / user
