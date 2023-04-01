@@ -1,8 +1,8 @@
 ## Packages (1/2): official / local registry
 - add, if necessary, local (= non officially registered packages) according to
 ```shell
-pkg> registry add https://github.com/control-toolbox/ct-registry.git
-     Cloning registry from "https://github.com/control-toolbox/ct-registry.git"
+pkg> registry add git@github.com:control-toolbox/ct-registry.git
+     Cloning registry from "git@github.com:control-toolbox/ct-registry.git"
        Added registry `ct-registry` to `~/.julia/registries/ct-registry`
 ```
 
