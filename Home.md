@@ -1,5 +1,5 @@
 ## Welcome to control‐toolbox wiki
 
-- [Developers setup](Dev-setup.md)
-- [Make a new release](Make-a-release.md)
-- [Misc](Misc.md)
+- [Developers setup](https://github.com/control-toolbox/control-toolbox.github.io/wiki/Dev-setup)
+- [Make a new release](https://github.com/control-toolbox/control-toolbox.github.io/wiki/Make-a-release)
+- [Misc](https://github.com/control-toolbox/control-toolbox.github.io/wiki/Misc)
