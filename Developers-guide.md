@@ -65,7 +65,8 @@ Pkg.develop(path=pwd()); include("docs/make.jl"); Pkg.rm("MyAwsomePackage")
 ```
 
 >[!NOTE]
-> - There are three commands in the last line; The first command `Pkg.develop(path=pwd())` add the package in `docs/Project.toml` to make it visible for the documentation. Thanks to this command, you can add `using MyAwsomePackage` in `docs/make.jl` or in the markdown files to get access to methods from your package to generate the documentation or to add docstrings. See the Julia documentation generator [Documenter.jl](https://documenter.juliadocs.org) for details. 
+> There are three commands in the last line.
+> - The first command `Pkg.develop(path=pwd())` add the package in `docs/Project.toml` to make it visible for the documentation. Thanks to this command, you can add `using MyAwsomePackage` in `docs/make.jl` or in the markdown files to get access to methods from your package to generate the documentation or to add docstrings. See the Julia documentation generator [Documenter.jl](https://documenter.juliadocs.org) for details. 
 > - The second command `include("docs/make.jl")` build the documentation and put it in `docs/build`. Open `docs/build/index.html` to see your documentation.
 > - The third command `Pkg.rm("MyAwsomePackage")` simply remove `MyAwsomePackage` to `docs/Project.toml`.
 
