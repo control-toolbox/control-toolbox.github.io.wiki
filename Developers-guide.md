@@ -54,6 +54,9 @@ Pkg.activate(".")
 Pkg.test()
 ```
 
+>[!TIP]
+> If you want to add some unit tests, please visit the [Unit Testing](https://docs.julialang.org/en/v1/stdlib/Test/) page.
+
 ## Build the documentation
 
 - Open a [terminal in VSCode](https://code.visualstudio.com/docs/terminal/basics), open <a href="https://docs.julialang.org/en/v1/manual/getting-started/">Julia's interactive session</a> and then write the following commands.
@@ -66,7 +69,9 @@ Pkg.develop(path=pwd()); include("docs/make.jl"); Pkg.rm("MyAwsomePackage")
 
 >[!NOTE]
 > There are three commands in the last line.
-> - The first command `Pkg.develop(path=pwd())` adds the package in `docs/Project.toml` to make it visible for the documentation. Thanks to this command, you can add `using MyAwsomePackage` in `docs/make.jl` or in the markdown files to get access to methods from your package to generate the documentation or to add docstrings. See the Julia documentation generator [Documenter.jl](https://documenter.juliadocs.org) for details. 
+> - The first command `Pkg.develop(path=pwd())` adds the package in `docs/Project.toml` to make it visible for the documentation. Thanks to this command, you can add `using MyAwsomePackage` in `docs/make.jl` or in the markdown files to get access to methods from your package to generate the documentation or to add docstrings. 
 > - The second command `include("docs/make.jl")` builds the documentation and put it in `docs/build`. Open `docs/build/index.html` to see your documentation.
 > - The third command `Pkg.rm("MyAwsomePackage")` simply removes `MyAwsomePackage` to `docs/Project.toml`.
 
+>[!TIP]
+> See the Julia documentation generator [Documenter.jl](https://documenter.juliadocs.org) to learn how to build the documentation from the docstrings and markdown files.
