@@ -43,6 +43,26 @@ We recommend to install the following extensions which are not necessary for a b
 
 <img width="300" alt="open folder" src="https://github.com/user-attachments/assets/3d0d449b-3161-47d2-a95a-d35742e9e8dd">
 
-- Open a [terminal in VSCode](https://code.visualstudio.com/docs/terminal/basics)
+<p>
+<p>
+
+- Open a [terminal in VSCode](https://code.visualstudio.com/docs/terminal/basics), open <a href="https://docs.julialang.org/en/v1/manual/getting-started/">Julia's interactive session (known as REPL)</a> and then write the following commands.
+
+```julia
+using Pkg
+Pkg.activate(".")
+Pkg.test()
+```
+
+## Build the documentation
+
+- Open a [terminal in VSCode](https://code.visualstudio.com/docs/terminal/basics), open <a href="https://docs.julialang.org/en/v1/manual/getting-started/">Julia's interactive session (known as REPL)</a> and then write the following commands, replacing `CTApp` by the name of your package.
+
+```julia
+using Pkg
+Pkg.activate("docs")
+Pkg.develop(path=pwd()); include("docs/make.jl"); Pkg.rm("CTApp")
+```
+
 
 
