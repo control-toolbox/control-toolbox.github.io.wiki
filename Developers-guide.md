@@ -10,7 +10,7 @@ cd ~/dev
 
 Copy the `ssh` or `html` url:
 
-<img width="600" alt="clone" style="margin-bottom:20px" src="https://github.com/user-attachments/assets/720759ab-760f-450a-8ce7-b3abdd7643de">
+<img width="600" alt="clone" style="margin-bottom:20px;" src="https://github.com/user-attachments/assets/720759ab-760f-450a-8ce7-b3abdd7643de">
 
 and clone the repository:
 
