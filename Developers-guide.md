@@ -46,7 +46,7 @@ We recommend to install the following extensions but there are not necessary for
 <p>
 <p>
 
-- Open a [terminal in VSCode](https://code.visualstudio.com/docs/terminal/basics), open <a href="https://docs.julialang.org/en/v1/manual/getting-started/">Julia's interactive session (known as REPL)</a> and then write the following commands.
+- Open a [terminal in VSCode](https://code.visualstudio.com/docs/terminal/basics), open <a href="https://docs.julialang.org/en/v1/manual/getting-started/">Julia's interactive session</a> and then write the following commands.
 
 ```julia
 using Pkg
@@ -56,7 +56,7 @@ Pkg.test()
 
 ## Build the documentation
 
-- Open a [terminal in VSCode](https://code.visualstudio.com/docs/terminal/basics), open <a href="https://docs.julialang.org/en/v1/manual/getting-started/">Julia's interactive session (known as REPL)</a> and then write the following commands.
+- Open a [terminal in VSCode](https://code.visualstudio.com/docs/terminal/basics), open <a href="https://docs.julialang.org/en/v1/manual/getting-started/">Julia's interactive session</a> and then write the following commands.
 
 ```julia
 using Pkg
