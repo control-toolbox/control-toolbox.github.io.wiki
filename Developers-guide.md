@@ -29,7 +29,7 @@ We recommend to use &nbsp; <a href="https://code.visualstudio.com">
 
 Then, install the [Julia extension](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia).
 
-We recommend to install the following extensions which are not necessary for a basic usage:
+We recommend to install the following extensions but there are not necessary for a basic usage:
 
 - [Github Actions](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions)
 - [GitHub Markdown Preview](https://marketplace.visualstudio.com/items?itemName=bierner.github-markdown-preview)
