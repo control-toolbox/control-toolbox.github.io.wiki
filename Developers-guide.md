@@ -1,4 +1,4 @@
-This tutorial explains how to develop on a repository from the control-toolbox ecosystem. For the presentation, we consider the [CTApp.jl](https://github.com/control-toolbox/CTApp.jl) repository. We suppose you have installed [Julia](https://julialang.org/downloads/).
+This tutorial explains how to develop on a repository from the control-toolbox ecosystem based on the template [CTApp.jl](https://github.com/control-toolbox/CTApp.jl). We suppose you have installed [Julia](https://julialang.org/downloads/) and that your package is called `MyAwsomePackage.jl`.
 
 ## Clone the repository on local disk
 
@@ -8,7 +8,7 @@ Got to the location of your choice where the repository will be put. For instanc
 cd ~/dev
 ```
 
-Copy the `ssh` or `html` url:
+Copy the `ssh` or `html` url, see where to click on the following image:
 
 <img width="600" alt="clone" src="https://github.com/user-attachments/assets/720759ab-760f-450a-8ce7-b3abdd7643de">
 
@@ -17,7 +17,7 @@ Copy the `ssh` or `html` url:
 and clone the repository:
 
 ```bash
-git clone git@github.com:control-toolbox/CTApp.jl.git
+git clone the-url-you-have-copied
 ```
 
 ## Install VSCode
@@ -39,7 +39,7 @@ We recommend to install the following extensions which are not necessary for a b
 
 ## Run unit tests
 
-- Run VSCode and open the folder `~/dev/CTApp.jl`.
+- Run VSCode and open the folder `~/dev/MyAwsomePackage.jl`.
 
 <img width="300" alt="open folder" src="https://github.com/user-attachments/assets/3d0d449b-3161-47d2-a95a-d35742e9e8dd">
 
@@ -56,13 +56,16 @@ Pkg.test()
 
 ## Build the documentation
 
-- Open a [terminal in VSCode](https://code.visualstudio.com/docs/terminal/basics), open <a href="https://docs.julialang.org/en/v1/manual/getting-started/">Julia's interactive session (known as REPL)</a> and then write the following commands, replacing `CTApp` by the name of your package.
+- Open a [terminal in VSCode](https://code.visualstudio.com/docs/terminal/basics), open <a href="https://docs.julialang.org/en/v1/manual/getting-started/">Julia's interactive session (known as REPL)</a> and then write the following commands.
 
 ```julia
 using Pkg
 Pkg.activate("docs")
-Pkg.develop(path=pwd()); include("docs/make.jl"); Pkg.rm("CTApp")
+Pkg.develop(path=pwd()); include("docs/make.jl"); Pkg.rm("MyAwsomePackage")
 ```
 
-
+>[!NOTE]
+> - There are three commands in the last line; The first command `Pkg.develop(path=pwd())` add the package in `docs/Project.toml` to make it visible for the documentation. Thanks to this command, you can add `using MyAwsomePackage` in `docs/make.jl` or in the markdown files to get access to methods from your package to generate the documentation or to add docstrings. See the Julia documentation generator [Documenter.jl](https://documenter.juliadocs.org) for details. 
+> - The second command `include("docs/make.jl")` build the documentation and put it in `docs/build`. Open `docs/build/index.html` to see your documentation.
+> - The third command `Pkg.rm("MyAwsomePackage")` simply remove `MyAwsomePackage` to `docs/Project.toml`.
 
