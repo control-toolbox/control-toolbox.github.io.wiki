@@ -1,6 +1,6 @@
 This tutorial explains how to develop on a repository from the control-toolbox ecosystem based on the template [CTApp.jl](https://github.com/control-toolbox/CTApp.jl). We suppose you have installed [Julia](https://julialang.org/downloads/) and that your package is called `MyAwsomePackage.jl`.
 
-## Clone the repository on local disk
+## Clone the repository
 
 Got to the location of your choice where the repository will be put. For instance,
 
