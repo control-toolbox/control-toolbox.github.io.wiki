@@ -1,5 +1,6 @@
 ## Misc
 
+- [Developers setup](https://github.com/control-toolbox/control-toolbox.github.io/wiki/Dev-setup)
 - [Julia Package Setup Tutorial by Brian Jackson](http://bjack205.github.io/tutorial/2021/07/16/julia_package_setup.html)
 - [PkgTemplates.jl](https://juliaci.github.io/PkgTemplates.jl/stable/)
 - [CI with private registry](https://github.com/julia-actions/add-julia-registry)
