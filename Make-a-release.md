@@ -14,7 +14,7 @@ In `Julia`, the `version` is written is the `Project.toml` file at the root of t
 
 In case you want to start from a previous release instead of an active branch, for instance for a patch:
 - find the corresponding commit Id in the Releases page
-- recover this particular code version with `git checkout commit_id`; you will see a 'detached head' warning from git.
+- retrieve this code version with `git checkout commit_id`; you will see a 'detached head' warning from git.
 - switch to a new branch with `git switch -c patch_branch`
 - make you modifications (including the version number !), commit and push your new branch normally   
 - trigger the release by commenting on the commit with `@JuliaRegistrator register()`
