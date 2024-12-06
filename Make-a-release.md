@@ -12,6 +12,14 @@ Additional labels for pre-release and build metadata are available as extensions
 
 In `Julia`, the `version` is written is the `Project.toml` file at the root of the package.
 
+In case you want to start from a previous release instead of an active branch, for instance for a patch:
+- find the corresponding commit Id in the Releases page
+- recover this particular code version with `git checkout commit_id`; you will see a 'detached head' warning from git.
+- switch to a new branch with `git switch -c patch_branch`
+- make you modifications (including the version number !), commit and push your new branch normally   
+- trigger the release by commenting on the commit with `@JuliaRegistrator register()`
+- note that a few days may pass before the new version is available
+
 ## Register in the General registry and tag
 
 We assume here that your package is in the [General registry](https://github.com/JuliaRegistries/General).
