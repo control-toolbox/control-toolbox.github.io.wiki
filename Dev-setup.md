@@ -1,59 +1,101 @@
-## Packages (1/2): official / local registry
-- add, if necessary, local (= non officially registered packages) according to (SSH)
+# 🧰 Dev Setup
+
+This page explains how to set up your Julia environment to develop or use packages from the **control-toolbox** ecosystem.
+
+---
+
+## 📦 Packages (1/2): Official vs Local Registry
+
+All packages of the ecosystem are now available in the **official Julia General Registry** —  
+you no longer need to manually add a local registry.
+
+> [!NOTE]
+> The *local registry* (`ct-registry`) is **deprecated** and should only be used for legacy setups or historical purposes.
+
+If you still need it for compatibility reasons, you can add it manually:
+
+**SSH:**
 ```shell
 pkg> registry add git@github.com:control-toolbox/ct-registry.git
 ```
-or (HTTP)
+
+**HTTP:**
 ```shell
 pkg> registry add https://github.com/control-toolbox/ct-registry.git
 ```
 
-## [Packages (2/2): add / dev](https://pkgdocs.julialang.org/v1/managing-packages/#developing)
-- either use a stable version of a package (pinned version using `Project.toml`)
+---
+
+## 🧩 [Packages (2/2): add / dev](https://pkgdocs.julialang.org/v1/managing-packages/#developing)
+
+You can either use a **stable (registered)** version of a package,  
+or **develop** one locally or from a Git repository.
+
+- **Use a registered version** (recommended for users):
 ```shell
 pkg> add MyPackage
 ```
-- or use an under development one (referenced either from a local path, or from a git repo):
+
+- **Develop a local version** (for contributors):
 ```shell
 pkg> dev /home/user/OptimalControl.jl
-   Resolving package versions...
 ```
-- to go back to a registered version, do
-```julia
+
+- **Return to the registered version**:
+```shell
 pkg> free OptimalControl.jl
 ```
 
-## Person: developer / user
-- as a developer, activate the project from its root dir (containing `Project.toml`)
-```shell
-pkg> activate .
-```
-- followed by an (to create the `Manifest.toml`)
-```shell
-pkg> instantiate
-```
-- and run the test like this
-```shell
-pkg> test
-```
-- or from the shell
-```shell
-julia --project=. -e 'using Pkg; Pkg.test()' |& tee -a /tmp/log
-```
-- as a user, I just want to use the developed package, for instance inside a notebook:
+---
+
+## 👥 Person: Developer vs User
+
+### 👨‍💻 Developer
+
+If you are contributing to a package:
+
+1. Activate the project (from the directory containing `Project.toml`):
+   ```shell
+   pkg> activate .
+   ```
+
+2. Instantiate dependencies:
+   ```shell
+   pkg> instantiate
+   ```
+
+3. Run tests:
+   ```shell
+   pkg> test
+   ```
+   or equivalently from the shell:
+   ```shell
+   julia --project=. -e 'using Pkg; Pkg.test()' |& tee -a /tmp/log
+   ```
+
+### 🙋‍♀️ User
+
+If you only need to **use** the developed package (for example, inside a notebook):
+
 ```julia
 using MyPackage
 ```
 
-## Misc
-- to use a module that is inside the current project
+---
+
+## 🧠 Misc
+
+To import a **module defined inside your current project**, use a relative reference:
+
 ```julia
 using .MyModule
 ```
 
-## Update a dependency of your package
+---
 
-Check for outdated packages and then update the compatibility written in the `Project.toml`file.
+## 🔄 Update a Dependency
+
+To check for outdated dependencies and update your `Project.toml` compat entries:
 
 ```julia
 julia> ]
@@ -62,3 +104,20 @@ pkg> update
 pkg> st --outdated
 pkg> compat
 ```
+
+---
+
+✅ **Summary**
+
+| Role | Typical actions |
+|------|------------------|
+| **User** | `pkg> add MyPackage` |
+| **Developer** | `pkg> dev /path/to/MyPackage` then `pkg> activate .` and `pkg> test` |
+| **Maintainer** | Update dependencies and check `compat` entries |
+| **Legacy setups** | May still require adding the local registry (`ct-registry`) |
+
+---
+
+📚 **See also:**  
+- [Contribution Guidelines](https://github.com/control-toolbox/control-toolbox.github.io/wiki/Contribution-Guidelines)  
+- [Developer Guide](https://github.com/control-toolbox/control-toolbox.github.io/wiki/Developer-guide)
